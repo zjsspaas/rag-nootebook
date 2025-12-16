@@ -1,0 +1,5 @@
+# 阶段1.1: 原理导论依赖
+transformers>=4.30.0
+torch>=2.0.0
+sentencepiece>=0.1.99
+tqdm>=4.65.0

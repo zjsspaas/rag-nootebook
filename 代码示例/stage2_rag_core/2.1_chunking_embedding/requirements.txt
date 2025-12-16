@@ -1,0 +1,7 @@
+# 阶段2.1: 文档切分与向量化依赖
+sentence-transformers>=2.2.2
+transformers>=4.30.0
+torch>=2.0.0
+chromadb>=0.4.15
+numpy>=1.24.0
+tqdm>=4.65.0

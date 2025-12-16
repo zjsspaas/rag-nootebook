@@ -1,0 +1,5 @@
+# 阶段4.1: 容器化部署依赖
+streamlit>=1.28.0
+langchain>=0.1.0
+chromadb>=0.4.15
+sentence-transformers>=2.2.2

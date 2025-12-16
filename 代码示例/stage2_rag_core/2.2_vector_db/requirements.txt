@@ -1,0 +1,5 @@
+# 阶段2.2: 向量数据库部署依赖
+chromadb>=0.4.15
+pymilvus>=2.3.0
+sentence-transformers>=2.2.2
+numpy>=1.24.0

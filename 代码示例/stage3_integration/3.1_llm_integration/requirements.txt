@@ -1,0 +1,6 @@
+# 阶段3.1: LLM集成与提示工程依赖
+langchain>=0.1.0
+chromadb>=0.4.15
+sentence-transformers>=2.2.2
+transformers>=4.30.0
+torch>=2.0.0
